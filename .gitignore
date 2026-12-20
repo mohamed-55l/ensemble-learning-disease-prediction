@@ -1,0 +1,17 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Gros fichiers (images HAM10000 : ne garder que le CSV de métadonnées)
+data/raw/*.jpg
+data/raw/*.zip
+catboost_info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
